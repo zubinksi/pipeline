@@ -1,6 +1,6 @@
 {
   "started": "2026-11-24",
-  "updated": "2026-11-27T21:55:45+00:00",
+  "updated": "2026-11-28T20:52:44+00:00",
   "changes": [
     {
       "id": "news-41635b0cf317",
@@ -202,6 +202,38 @@
       "extra": {
         "summary": "Is Summit Therapeutics (SMMT) Undervalued As The FDA Rejects Ivonescimab For Now? Simply Wall St",
         "published": "2026-11-27T20:10:30+00:00"
+      }
+    },
+    {
+      "id": "news-c10a8800c3be",
+      "kind": "news",
+      "drug": "inclisiran",
+      "what": "Novartis\u2019 Leqvio delivers positive Phase III results raising hopes of reducing heart attack and stroke risk",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWmdEZktFODFubEk3T2U4VVhReEZmQWpOTDhCeEw5YUlQUlFHZHRmMFlzeXlQekk4clJDek85bUlnMkVrUFFPeXVDREpwaXNaY0VSc216WWJqd1NPc09IWUlpU05QVXpCZEVaZWFLOGNhRTQ0NEpXVGdGSzRWYkw3a2duWkdRU1lWMnJaeWtMVFpMT0Y5bzNJeDE1aEpJVjdhYjA5emxkQ1NMRHN1U09Pd2ZfNEpBSXJzaUJjSE9xeTNzWHpNMU45RkV5Q2JoZnJoNTRvaFlqUVprUjBQajY2TUoxSVIyNmxueTRMYjQyTVRPeVXSAfoBQVVfeXFMTUhHNzUySk9aeVd3a2RDMTNha1dScVBLTlZNTUtxdlV3WFF1a25wLVhobF9mcW9HSDFjc0c5WlE4RFh4T3pkZFk5a2NyY0pONWtzLXQ2R0JjWF82TnM5czF5TE01SEZVekRQZkV6Nm9SNWpBbFl4Qko2QTVCaHNVZ1JLSzVlbHM1SHg0QVotZFAydFQwMkhnNnlQSWVmMVNYSmlpUE9sb2NjUTNJWElIS0pOYzlfTU1NVHMxVUpfOGRPbnBjUTNFSVFleEJzYTVFZGhSU3NRdmQ4YXJVelBMSHlnTnc0TzVMM0lveEM2RVRlb1hOQ0hodVVwZw?oc=5",
+      "source": "Indian Pharma Post",
+      "why": "A shot twice a year that lowers LDL by switching off PCSK9 in the liver.",
+      "topic": "",
+      "found": "2026-11-28T20:52:44+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Novartis\u2019 Leqvio delivers positive Phase III results raising hopes of reducing heart attack and stroke risk Indian Pharma Post",
+        "published": "2026-11-28T11:13:44+00:00"
+      }
+    },
+    {
+      "id": "news-f118c3392fda",
+      "kind": "news",
+      "drug": "inclisiran",
+      "what": "Inclisiran Reduces Major Cardiovascular Events in ORION-4 Phase 3 Trial",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd3RLY04zbVdkY3NFNW5BZFNXc3p4ekJpLWFJdjh5V1dFNzRldnJqUXEyVWN4TlF3ZW5uX0FhSzItc0JVTzktNVhLNnBwLWlVNV9uNVl0STJYUHZicnFQdDhrMkxNekVBbUh1Mk90RGVBVm9zbndLdkF0VTluYUFKZUVSSXktLW1pYXREOXozRkV1WFF4OFM5U1hRSFBsMXg2d185ZWVxQnVZc1pBXy1RbUVkOHg0NEhaXzhYQ3ZBX2taWnBHbUHSAcsBQVVfeXFMTjZCMG1XREFackJDZVNNdHJGMDMtVk5US2lkT1JFS2ZVZHA0dU02SnRScVVSYzduMm9aV1BUdHdBMmVJNnpmSk84WlNyZVZ4a1Exb25VcmF4bmNoSlJfOHA5OTVKU3RmUDlna3ZSZVNhVzJfbnBweUpZSkdFajN6ZTlGUHlVZmx4MkZEaTJMY1BiYTh0Q2lHLTg0MEJrS0VGemFfMmJNUE92RXgxS1B4QTdFZ3Z3eUR3RXZja0d5QUloRXNCQ0FsX0ktWHc?oc=5",
+      "source": "Medical Dialogues",
+      "why": "A shot twice a year that lowers LDL by switching off PCSK9 in the liver.",
+      "topic": "",
+      "found": "2026-11-28T20:52:44+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Inclisiran Reduces Major Cardiovascular Events in ORION-4 Phase 3 Trial Medical Dialogues",
+        "published": "2026-11-28T04:30:29+00:00"
       }
     }
   ],
