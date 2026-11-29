@@ -1,6 +1,6 @@
 {
   "started": "2026-11-24",
-  "updated": "2026-11-28T20:52:44+00:00",
+  "updated": "2026-11-29T21:16:39+00:00",
   "changes": [
     {
       "id": "news-41635b0cf317",
@@ -234,6 +234,22 @@
       "extra": {
         "summary": "Inclisiran Reduces Major Cardiovascular Events in ORION-4 Phase 3 Trial Medical Dialogues",
         "published": "2026-11-28T04:30:29+00:00"
+      }
+    },
+    {
+      "id": "news-e80e304384d6",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Burj Khalifa illuminates following EDE\u2019s approval of Lilly\u2019s Foundayo",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzNPSFg3eW1yUk9aOXpiTms0emNLUlp0T3Y2NGxPLXhiR2FIS3ZEdUVFYkQ1dTk0Wm5EQ3p4NVczN2RTYjIxZmYtYlFJaGJ6Q3lNNnhyWG8zN0x4bDJxc3hOZklteGktcHY0MFZnNkdpanV5a1JjLVJXbVRoX1dULXVTeXdsd0hJOC10ZFE4bzU0OFN2LXpFaVZHdFJzMU1Mb2RuekhJY3lUVG4yZkFCMtIBwwFBVV95cUxQamVOM0pjNDU4NjlqTmxDc0djdTRsQUFrc3d2NEg0X25FS3hTbmF1NDFrMUlPS2YzTk4tRlpyZjJXWGN0UFpjaGktb0Ryd3c1UjBnTDMzclVZOUFOeW1qZjgtQW9nd0VpN3laSjhEUGZyVHNlOF9OM0dwUVNIckY4aGtLZ3pkZExuNm9oVU9mTzVLY1FxT0RIOHlIVW5GZk5UVFZIckJpRDZTVXZwV0xKXzNNVE1QaWZrODViYWVVUUx6WlE?oc=5",
+      "source": "Gulf News",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-11-29T21:16:39+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Burj Khalifa illuminates following EDE\u2019s approval of Lilly\u2019s Foundayo Gulf News",
+        "published": "2026-11-29T07:28:00+00:00"
       }
     }
   ],
