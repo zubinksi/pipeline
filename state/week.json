@@ -1,6 +1,119 @@
 {
   "started": "2026-12-01",
-  "updated": "",
-  "changes": [],
+  "updated": "2026-12-02T11:45:18+00:00",
+  "changes": [
+    {
+      "id": "news-1b9df8965acf",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Taking Ozempic or Mounjaro? The FDA just added an eye-risk warning to all GLP-1 drugs; Here is what the r",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQlE3bzZlRG5MbDZONEIyX3NzOEk5NGY4OEEwSWVpYjhCWlRxX3ZvcmtRYkZTM2pqZ3hKakxPOHNfSlN4RFJGY09jc3FMYW5BcWtWN3dlSVI2RHZnQVFXaHE5TjhGNjBuX3RQa2xsS2lyczNMWVVxbTEyUnRORWZkRGd1bTN0dDVBaVpQbHJBSXQtVGVIQzhuVjA3bkZla2hSQVFaTE9kQmZ6Z1U4TC1lQ0NveHBvaE1tTTFmYnRSSkZHTkxzSWJZVzFTdzdFMS05LUp3WER4TmF2NTRGMWdPWmk3NHlxYUtyRFNaTEYzcTdabUYwRlRuWXhCVzduRUJKZ21fS19NdjNrMjNXTDZWNG9RdHloUnFqT3JMc2dpTllqT18yTTRnQzhpcUdRQUNrVXU2M3Nwb0fSAb4CQVVfeXFMTXk4ZFN6RmRHb21PLTF4R0xoQ2lqNHgzMzZJenhNQjFGMFRpYms3bFlaOVEtTWxIMzlvazcyRHF2TXpOMHpHWjJERFpGSXRQTWg2NVdrZFZrQ2JDQnRhT1p2OG05NTVXZHZ3Y2ppMDM4eG93QWdVS1dTLVBUeGxEaUl0N2hBQnhtUHQwOUlGTHR6TFFBbEhmS3BEM19pUHNqUmplcUN2WjEwMDdiR1ZiaV8tdFlKSmRSX0lUR19lU0U2aUpWUTYzc09CVF95ZkplZktKZUtHa2J4bWNWZEZfR0FpMTl2OUNmUklCUlZLRWptTWtLbVctdjVKcVhBby1BNkZ2SVVHNTBtUThVQVJ4clBHbmZXTVpKWExQR2RDbVhIcFBHMmZpWXFUbThLczgxeHM3NHRyLVhxV2I0X0V3?oc=5",
+      "source": "The Times of India",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-02T11:45:18+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Taking Ozempic or Mounjaro? The FDA just added an eye-risk warning to all GLP-1 drugs; Here is what the r The Times of India",
+        "published": "2026-12-02T09:30:00+00:00"
+      }
+    },
+    {
+      "id": "news-6ee2d38c1dd0",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Japan Post halts chilled parcel service to island over Mounjaro",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhNmUxMzBRSjc4dDQ1TUQ0SHRyaXJnYzB4MENxV3VxR2V0R1oyVllaODh0WGdjRFVMdm1aTW84eTZScUdUcGQxRGtRQm9HcFl1VGhZSGln?oc=5",
+      "source": "\u671d\u65e5\u65b0\u805e",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-02T11:45:18+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Japan Post halts chilled parcel service to island over Mounjaro \u671d\u65e5\u65b0\u805e",
+        "published": "2026-12-02T07:44:00+00:00"
+      }
+    },
+    {
+      "id": "news-bd1eda294988",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Lilly wins Canadian approval for once-daily Foundayo weight-loss pill",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnk4c2M3V081SmlZQXR3Q3lNZTJnZzU3eHl0Q2pZY0lBamxXRHlQaDh1ZmhJMWJXeURLc2FnU2laekl6dzlSZGI3NVpsUU5seG5TQmZxU1pYZGdodm96T3dkT19TQ09UR2VRSzJqQ2p0LUx4SEFmcXUxdDBRS1FmN0hIb3NfMm1CcW9UQmtJbVZnMzk0TXlR?oc=5",
+      "source": "Rich Picks Daily",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-02T11:45:18+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly wins Canadian approval for once-daily Foundayo weight-loss pill Rich Picks Daily",
+        "published": "2026-12-01T20:00:00+00:00"
+      }
+    },
+    {
+      "id": "news-b3a39f2c228d",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Lilly's Foundayo\u00ae (orforglipron), approved as Canada's first and only once-daily GLP-1 pill for weight loss",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPb3RHa2Qtb20tbklpU1kxSElNUWtOYTlWaVJiUE1oNkxmRW81Q1kyeEpyS0RTMG1sa0kzalpWUENyd0ZoaDBEcEx2LWlLSVhaQzdhMGFCaTJaWlpSVFhNeFJqOG55amc0ZW0zdThVNjVNN1p6T0d4cVZvR1NQaHBoN3haQW9Gb2NGYldaMjlDRDhCVW5sRUl4SUpmRFR0a1hVR2x3QmxEelpxSHJUN0RpVEFEMzZxVDN0dUFQSk05dlEyWmdNc05oWC1QZ09Ba3RMN2JPOVVldHlvY3VXZkd3NjFHUzV3b0JVU2pUa0lnWQ?oc=5",
+      "source": "PR Newswire Canada",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-02T11:45:18+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly's Foundayo\u00ae (orforglipron), approved as Canada's first and only once-daily GLP-1 pill for weight loss PR Newswire Canada",
+        "published": "2026-12-01T14:00:00+00:00"
+      }
+    },
+    {
+      "id": "news-afb90b087d0e",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "Retatrutide Weight Loss Trials: What the Latest Phase 3 Data Actually Shows for Consumers",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORWFRaHRBS3c2b1NtZ3JSaDd3cTdZUlFPTHhkNTUtdmNTaXM2R3hKMDNlaHlGRHVnTmJJd2lWNUhfQ0txZmR3cWtkdXAwd1JEZklLcEZmUk0tNHc1anZkQm5JOG9tVndiLVRwVUpZQTRmbnZEb3hDd0pETERlczF4cU50ZDRWRURrRGJvRUptbVE2UndaMHFmbm5zM2lsMFVvNDNkZVBqSUxPd3k2aE1zamR4R3VwWmlUX1JmcHVkVm9aVTNOV0w2Zzk0ZHgtbzF0NHlWRVJ0RGYtR3ZTTDdla0lIRUgxTVlmZ1ZBNDRsNkZNdw?oc=5",
+      "source": "Comit\u00e9 Asesor de Vacunas de la AEP",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-02T11:45:18+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Retatrutide Weight Loss Trials: What the Latest Phase 3 Data Actually Shows for Consumers Comit\u00e9 Asesor de Vacunas de la AEP",
+        "published": "2026-11-29T08:21:14+00:00"
+      }
+    },
+    {
+      "id": "news-b51166cb838a",
+      "kind": "news",
+      "drug": "ivonescimab",
+      "what": "HARMONi-3 Phase III: Ivonescimab Plus Chemotherapy Reduces Progression Risk by 30% Versus Pembrolizumab-Based Treatment in Squamous NSCLC",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pTXIxOUVIa29qbXdROXB4Y1JiTFh3WDNoSGozdkFSWDZSb0t5Mi1reW4yMHlrOXhqOGJVczZ4ZWlOdTZ3TWYwRy1SUnBHLVZnUWpwNkhTbzl0TlBIOXdwZWJQZnVzdw?oc=5",
+      "source": "Oncodaily",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-02T11:45:18+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "HARMONi-3 Phase III: Ivonescimab Plus Chemotherapy Reduces Progression Risk by 30% Versus Pembrolizumab-Based Treatment in Squamous NSCLC Oncodaily",
+        "published": "2026-12-01T17:00:26+00:00"
+      }
+    },
+    {
+      "id": "news-e443d876f2d4",
+      "kind": "news",
+      "drug": "ivonescimab",
+      "what": "Summit Therapeutics reports positive Phase III results for ivonescimab in lung cancer trial",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUnltb05vZ19DRU1td2E4LXNHWWU4SFM4VThmUmwzcWVUbGdUOXRqWWtlSUNxZXkxVFJydkNzZWFDVmFkaXA1VHQ5V0s3Z1hETEFyZWZGazRvaWRZVmRRM3NhbXVrdHl0M0x0ZHZRalRYQmNPT3VETjBQOFRwQVkxUTU4WW1icHlXQ2Q3RUNCeXhnWWV3SnFUOUFaRDVkcEszSWNQdDF5WWZVanM0V0dXNlZ2WUZPVHBTZkpEZGxOLWRMcEdfMkZHRUZjX1VFU0VRZzlrRC1RZkdBNk9kaDRSUg?oc=5",
+      "source": "Investing.com",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-02T11:45:18+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Summit Therapeutics reports positive Phase III results for ivonescimab in lung cancer trial Investing.com",
+        "published": "2026-12-01T16:01:35+00:00"
+      }
+    }
+  ],
   "errors": []
 }
