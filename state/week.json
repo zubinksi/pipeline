@@ -1,6 +1,6 @@
 {
   "started": "2026-12-01",
-  "updated": "2026-12-02T11:45:18+00:00",
+  "updated": "2026-12-03T15:49:48+00:00",
   "changes": [
     {
       "id": "news-1b9df8965acf",
@@ -113,7 +113,73 @@
         "summary": "Summit Therapeutics reports positive Phase III results for ivonescimab in lung cancer trial Investing.com",
         "published": "2026-12-01T16:01:35+00:00"
       }
+    },
+    {
+      "id": "news-a2f4da4897ac",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Fake Mounjaro warning after reports of people falling ill",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wZmVMT3c5UUQzUzJyQ3labUVHYVR3c0VPZE9kLWJXZjZCNTNDd242SVhGenpTeTdmRGs1T21UbHE0dVhWNkNJSUc5S0szVExjTjluN3NySUVhQk9QZUE?oc=5",
+      "source": "BBC",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-03T15:49:48+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Fake Mounjaro warning after reports of people falling ill BBC",
+        "published": "2026-12-03T06:25:41+00:00"
+      }
+    },
+    {
+      "id": "news-7d2b22f45eed",
+      "kind": "news",
+      "drug": "semaglutide",
+      "what": "FDA Approves Oral Semaglutide 25 mg (Ozempic pill) for Type 2 Diabetes",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYzhNbzdtb050WFIxNENuSVY5SUFMRTgtdVpmdWF4SkpzaTEzOHAwazl6Z2I3U1VyNEVQWlJtYm1oQllIMURDV1o0WWZWaVVNRjlEc0NnX2VCdE1WRWlCLUh5STRNbGdud0xyMGNSTEU2QXZtYzgtOGNIbHJ5cURnNlJwZlRQR2Ztdzh2MHdvaHA3QkZUOHlnSFhHczc1QQ?oc=5",
+      "source": "HCPLive",
+      "why": "The first of the new weight-loss drugs: a weekly GLP-1 shot, now also a daily pill. Sold as Ozempic for diabetes.",
+      "topic": "",
+      "found": "2026-12-03T15:49:48+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "FDA Approves Oral Semaglutide 25 mg (Ozempic pill) for Type 2 Diabetes HCPLive",
+        "published": "2026-12-03T13:05:44+00:00"
+      }
+    },
+    {
+      "id": "news-6b4ceab9bf37",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Health Canada Approves Foundayo GLP-1 Pill For Weight Loss",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBESHlZYkxkdXlCTFJnOFZHbnl2cHNYcURhSHdtLXFmVnBkZk9OZlAzQS1Bb1RINzlFdmxYcll0SnFINkdJUVJGVlhhM1VCNVVhNWZGTDY3RlRJdXNRcTNkdk5abFY1WU4x?oc=5",
+      "source": "Forbes",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-03T15:49:48+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Health Canada Approves Foundayo GLP-1 Pill For Weight Loss Forbes",
+        "published": "2026-12-02T14:47:37+00:00"
+      }
+    },
+    {
+      "id": "news-846e93e77ca0",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN0VUSU1icl8zLV9razJPeWNMX0RxZ09VeVZvb3M5QWl2Ty12TUxmZXhQbEJPbFI3b1djbFRyUHU4M3FDWUNQOFRiVUNCUERwd015bGVtbWhfb1JfSDhzbFhFWjl2eFFpaWFxWUhPb013VW54VTBpRkJOSU1tbHU5am5ZWFBMaHJBRF9rQUUyc21RTDJVQUtyOXJvWlh4Y25fMFVLbHc3UHlwZEVYeDY3ZHNhbzNfOEhZZEE3VHdobHJHajVQQmVBRnBKbFBUTlhrVFJKNXdhLVJNYUxVYWpmNXNWVjJxa2Rp?oc=5",
+      "source": "GlobeNewswire",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-03T15:49:48+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance GlobeNewswire",
+        "published": "2026-12-03T12:54:08+00:00"
+      }
     }
   ],
-  "errors": []
+  "errors": [
+    "Google News"
+  ]
 }
