@@ -1,6 +1,6 @@
 {
   "started": "2026-12-01",
-  "updated": "2026-12-03T15:49:48+00:00",
+  "updated": "2026-12-04T21:28:01+00:00",
   "changes": [
     {
       "id": "news-1b9df8965acf",
@@ -177,9 +177,52 @@
         "summary": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance GlobeNewswire",
         "published": "2026-12-03T12:54:08+00:00"
       }
+    },
+    {
+      "id": "status-NCT07517263-TERMINATED",
+      "kind": "trial_halted",
+      "drug": "pelacarsen",
+      "what": "Pelacarsen's final-stage trial was stopped early.",
+      "url": "https://clinicaltrials.gov/study/NCT07517263",
+      "source": "ClinicalTrials.gov",
+      "why": "A monthly shot that lowers Lp(a). It was the first Lp(a) drug to finish a large final-stage trial.",
+      "topic": "",
+      "found": "2026-12-04T21:28:01+00:00",
+      "tier": "top",
+      "extra": {}
+    },
+    {
+      "id": "news-10e5bb40c1b1",
+      "kind": "news",
+      "drug": "semaglutide",
+      "what": "FDA Approves Higher-Dose Semaglutide Pill for Type 2 Diabetes",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGV5RE1Sa0VHaTVhYWsxWFhPcnlMc2V5SC1SR1RQc3duVTJSZHFvZW5yeDZ4QnZlU1F5UG9zZ2VmNHZKMW9jUmVQaUtwamF6ZWRHSUd6Njhpa002WGhCaE9sLUhlYzZUZ1FiQ1ZjZWdwQmlIMF9wdkxWTkVfUGlHX2VnQ210SS1fWWI3Mk1qU21TNEVyREhmdw?oc=5",
+      "source": "Drug Topics",
+      "why": "The first of the new weight-loss drugs: a weekly GLP-1 shot, now also a daily pill. Sold as Ozempic for diabetes.",
+      "topic": "",
+      "found": "2026-12-04T21:28:01+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "FDA Approves Higher-Dose Semaglutide Pill for Type 2 Diabetes Drug Topics",
+        "published": "2026-12-04T14:36:46+00:00"
+      }
+    },
+    {
+      "id": "news-dae35eb8363a",
+      "kind": "news",
+      "drug": "ivonescimab",
+      "what": "Friday Five \u2014 Ivonescimab bests Keytruda, key Lundbeck drug delivers in Phase III, Icotyde shows promise in Crohn's disease\u2026and more",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSaF9zWTNiVk5LYjBSWFdyZG1DcnNKVHJTTFZRb09fVEpEenRqTk9wV21aWXE4SUlJVTZ3U0dkWk1yMUNvb1FDOUdHQXh2d0NDdzNN?oc=5",
+      "source": "FirstWord Pharma",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-04T21:28:01+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Friday Five \u2014 Ivonescimab bests Keytruda, key Lundbeck drug delivers in Phase III, Icotyde shows promise in Crohn's disease\u2026and more FirstWord Pharma",
+        "published": "2026-12-03T17:58:09+00:00"
+      }
     }
   ],
-  "errors": [
-    "Google News"
-  ]
+  "errors": []
 }
