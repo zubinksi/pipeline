@@ -1,6 +1,25 @@
 {
   "started": "2026-12-08",
-  "updated": "",
-  "changes": [],
-  "errors": []
+  "updated": "2026-12-09T00:01:56+00:00",
+  "changes": [
+    {
+      "id": "news-b661492753b0",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "Retatrutide produced greater weight loss than tirzepatide in topline phase 3 results",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNczNaR1hpZzdNRTkwckJ4UWxDLTM0OUVhUHZmdXJwTWk2ZEFQS0d2T3BjY1BEaG5VdUxGdllWVV80LW1fQkhYb2RfQzQ2amNYUWR1TUpoWXBkT2s2VE83NC1wVmhPdU1Pa0pTT2VhLUR3VkhEeXJnX1hNa21aWU1RbnYxVVBSVkhfRW8wX2NHNllRNFp2dGpXTklHbmtYemZpVHNXWUN2alVOX2RjQUhwZWhCT3lHQTYx?oc=5",
+      "source": "2 Minute Medicine",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-09T00:01:56+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Retatrutide produced greater weight loss than tirzepatide in topline phase 3 results 2 Minute Medicine",
+        "published": "2026-12-08T13:27:11+00:00"
+      }
+    }
+  ],
+  "errors": [
+    "Google News"
+  ]
 }
