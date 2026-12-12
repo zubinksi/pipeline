@@ -1,6 +1,6 @@
 {
   "started": "2026-12-08",
-  "updated": "2026-12-11T06:33:38+00:00",
+  "updated": "2026-12-12T06:30:45+00:00",
   "changes": [
     {
       "id": "news-b661492753b0",
@@ -157,6 +157,54 @@
       "extra": {
         "summary": "Eli Lilly triple agonist retatrutide cuts 30.8 kg in phase 3 trial DongA Science",
         "published": "2026-12-09T07:07:00+00:00"
+      }
+    },
+    {
+      "id": "news-87aa94b4d3fc",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Lilly's oral GLP-1 'Orforglipron' approved in the U.S. for diabetes treatment",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55OG1BaDJ3cDVQOEQyU0RfM3p3NGhheHpvcWlpTU1JWFRTSmJKeEJscDRmbFE4U3FyNlFnbHhWeHZ2bTlBZFlpY3RsVGZvWmprS292NzRJYjVaN2VfY3E4bXFB?oc=5",
+      "source": "\uc7ac\uacbd\uc77c\ubcf4",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-12T06:30:45+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly's oral GLP-1 'Orforglipron' approved in the U.S. for diabetes treatment \uc7ac\uacbd\uc77c\ubcf4",
+        "published": "2026-12-12T04:10:04+00:00"
+      }
+    },
+    {
+      "id": "news-9f90fe662b80",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Lilly's Foundayo Gets FDA Approval for Type 2 Diabetes, Heating Up Race With Rival Novo Nordisk's Ozempic Pill",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWEhxYkVBNGE0QmYxdUJuNnUybVVCdWh6dmh5REpmOW9BSXlPeUpjU09YRjRzMTJLOS1Pc2s2bHdVV1owZDRtalh2MFN5YXBPYm43YlM1X3RRTlRZU19ZLU1QWmE5akt2czkyZVhIRU9DYjZ0U1I5YVdkY0R6dmg3MkdNNW1hbUFrdXlGY2xyMHNUcVl4M2RtdEUtOWZnNXB4MkhxeENWbnMtWUktOXc?oc=5",
+      "source": "Benzinga",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-12T06:30:45+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly's Foundayo Gets FDA Approval for Type 2 Diabetes, Heating Up Race With Rival Novo Nordisk's Ozempic Pill Benzinga",
+        "published": "2026-12-12T04:07:56+00:00"
+      }
+    },
+    {
+      "id": "news-7fa74cf18fc5",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "Retatrutide Beats Zepbound in Phase 3 Weight Loss Trial",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BSkdISnZaTlZwT0pnQmYwbXhIUl9RRWg2NkRJaTN5NnJPOENWcUFWblJuYk15MVdVV2J4WlZFQVIzR3RORWpiOTdwcWROV0taMEJ6WTJ3NjYyOTBTaEJPV2h6REh6QQ?oc=5",
+      "source": "cwibc.co.id",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-12T06:30:45+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Retatrutide Beats Zepbound in Phase 3 Weight Loss Trial cwibc.co.id",
+        "published": "2026-12-11T15:10:20+00:00"
       }
     }
   ],
