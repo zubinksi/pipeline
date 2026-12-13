@@ -1,6 +1,6 @@
 {
   "started": "2026-12-08",
-  "updated": "2026-12-12T06:30:45+00:00",
+  "updated": "2026-12-13T05:10:55+00:00",
   "changes": [
     {
       "id": "news-b661492753b0",
@@ -206,7 +206,57 @@
         "summary": "Retatrutide Beats Zepbound in Phase 3 Weight Loss Trial cwibc.co.id",
         "published": "2026-12-11T15:10:20+00:00"
       }
+    },
+    {
+      "id": "news-a358330b2fc7",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Lilly's New GLP-1 Pill Foundayo Can Be Taken Any Time Of Day Without Fasting: FDA Approves It For Type 2 Diabetes",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5",
+      "source": "Health and Me",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-13T05:10:55+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly's New GLP-1 Pill Foundayo Can Be Taken Any Time Of Day Without Fasting: FDA Approves It For Type 2 Diabetes Health and Me",
+        "published": "2026-12-13T04:39:30+00:00"
+      }
+    },
+    {
+      "id": "news-341a5738ee35",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Eli Lilly Receives FDA Approval For Foundayo Oral GLP-1 Treatment For Type 2 Diabetes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmoxQXRsSUJfQzJuQ2pJMkVOcWtCN0VWUW4tZ1dSV0xDUjFIRW83WGMzU0VTVlh5V0tvRFlzcjJpSFIwalJuLWFPZXE0ZUxrdjVtRUJ4dUZuVHRLbm42UFpaZ3F1VXEwTVg0X0lxNEQ2YkxqUGN1dEFBUHAyaGdvU1BuZjJpSUlXM3NudC1CVDJKazVGdUhfejVFOUZfb09kZEJGVzFjemo?oc=5",
+      "source": "Pulse 2.0",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-13T05:10:55+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Eli Lilly Receives FDA Approval For Foundayo Oral GLP-1 Treatment For Type 2 Diabetes Pulse 2.0",
+        "published": "2026-12-12T21:24:37+00:00"
+      }
+    },
+    {
+      "id": "news-3f3477b8027d",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "FDA approves Lilly\u2019s Foundayo pill for adults with type 2 diabetes",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR3RoYzRLdUNMcFpWRE5fY3I3NWxXb3BEcWtoVXY1QVFnd1ZydV9FRVJsZkFDOHpDbEs4RkYxMVZHTnlBQ2p3cTdERUhjVHlycVhZMmduX3NHLS1SYWRtblluMGstNDFPaVlWaWU1NkdaN21RSk04SGdsQXRMbjFYRmlZbzZTUQ?oc=5",
+      "source": "CASRAI",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-13T05:10:55+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "FDA approves Lilly\u2019s Foundayo pill for adults with type 2 diabetes CASRAI",
+        "published": "2026-12-12T17:31:39+00:00"
+      }
     }
   ],
-  "errors": []
+  "errors": [
+    "Google News"
+  ]
 }
