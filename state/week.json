@@ -1,6 +1,6 @@
 {
   "started": "2026-12-08",
-  "updated": "2026-12-13T05:10:55+00:00",
+  "updated": "2026-12-14T04:21:32+00:00",
   "changes": [
     {
       "id": "news-b661492753b0",
@@ -254,9 +254,103 @@
         "summary": "FDA approves Lilly\u2019s Foundayo pill for adults with type 2 diabetes CASRAI",
         "published": "2026-12-12T17:31:39+00:00"
       }
+    },
+    {
+      "id": "news-1e32764b8118",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "US approves Lilly's oral obesity drug Foundayo for type 2 diabetes",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFBRenFXZWhFOUx3amNqTjh2ajByVlJHX2t1WGlYMlRtT1B4TTRLNGxQQlhfRVNhWlhBZWlTUndtVE5BNXBRUlE1MlVOSzNhMXE4aXoxM3lYVGlaTHFJbjVCVDg1aW50MDcxSk54MU5VZDRCWF91dE8xRjdSTGxPNNIBlAFBVV95cUxOWHhFYmFyUVZ3ZVZMbGVDMHZ5X3RaRFVNdldCMkVRVXN6Vmg3UG9wVklqSnRRX3lOY05BdWVqbmt3dVo4c3RZRGZpc2VFeVZaY01NUFlyNGY3SGItMkx5ZWZJZ2RCSHdXWk9BT1VSSjNDalU2c3N3VTdYRU9uUUE1RFpkcHVaNDZsU3NMOS1RZVBibUMw?oc=5",
+      "source": "Chosunbiz",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-14T04:21:32+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "US approves Lilly's oral obesity drug Foundayo for type 2 diabetes Chosunbiz",
+        "published": "2026-12-13T23:34:00+00:00"
+      }
+    },
+    {
+      "id": "news-f80d95be14af",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Lilly\u2019s Foundayo Pill Wins FDA Approval for Type 2 Diabetes",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEgyWWxTbFpjazlWTmktTDZkYXV2cEFldnhyWm1PenlFWlhDXzNvV2NYT2dFV1VRMmdGa0VFWVg2bkFmYmZsZUR1QjZXWnZNOEFCNkxfUW9vODN4WndnU3pRUHVPcWItUUZjSnVtYmZrX1FrWWstNnJJWS0zX1JVOGNvMFdoazhLQkdpMWtlS2w5RjM5Ulh5T0VqTQ?oc=5",
+      "source": "AskTraders.com",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-14T04:21:32+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly\u2019s Foundayo Pill Wins FDA Approval for Type 2 Diabetes AskTraders.com",
+        "published": "2026-12-13T23:31:23+00:00"
+      }
+    },
+    {
+      "id": "news-a9b8fb2c91c6",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Eli Lilly (LLY) Could Be 7% Undervalued After FDA Approval For Foundayo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMlJqT3I5WUxJbGNid2dpNFlwTmVFQzBub19fZnpmQzJZUHZxNEo2UDVEeUZoNkt4VHNodGdUUlVrQ1JnamxOMU9BYUpUZmk1M1Nac0dNbGRJWHVCX2ZvdDJCQWE3aE9Hbm1xc0VRMzJNU09URzdIUU5fY1Q1WjNTSzVSUmIwVy1EdHRCRkRBTFAwem9RTGpMeFRBRzhPQ2Z2MGZfMVR4a2YyZTlTcUJud2FZNWJuT005Yml1OXpLcWNNLWNSSks4ZWNILU5kcGFVVERWS0N30gHbAUFVX3lxTE1UYWtPN01rRFEwYWN6TzgxN2xBUkFVcS1hemk1ODV0RWdialJqVGdxR0d3VnBOMUlKUWtqLVFMU1o5X24tNUtySDl4YlRKMy1xb0tZT1laMHB6TGI0aFlqMl80UFZaX2IyZURCSlYxenFPNzMyRXhNUHVRMGxYUFNXdVFvSktZWUxZTk1JNkEzdzBENmR2VVZWb2tYRWNGenpfOUxXTm4xYVh6bUxzeTZXUzBfVUFuWDdUa1VRajBkajVHOHJzZ1p3SWlHWnp0MXNRc05aSExvdjh3OA?oc=5",
+      "source": "Simply Wall St",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-14T04:21:32+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Eli Lilly (LLY) Could Be 7% Undervalued After FDA Approval For Foundayo Simply Wall St",
+        "published": "2026-12-13T12:10:19+00:00"
+      }
+    },
+    {
+      "id": "news-d151528ddf40",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "Eli Lilly's Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound in Phase 3 Head-to-Head Trial",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNblNNN0ZmMnh5SUxkSmplYUYyRGQ2S0NoVnNrSUVIdDVOX2VFS29ycExsVVN6Q0ljbUNscVEtcjhVSFpCaHQyNTZTYnltcjUwWkZlc2dxdGVKWmNSSFdpUEtaVHBvVm94ODBxNDZxc1llZU5ScTBuajI1WW1HSUJ1NGNZczBIUzc0VVF2c3V3Z3RVTERnOTFsZGhReFBIeUxaMS1RVE5rZmtYQ1BCX2RRU2laeTZ2cmZrdTAzV1ctdU1Ublp6c2t0SmhaS040RTluWE52Q2dVVGk4ZXVrTUxybUFpbmJ6Z9IB6wFBVV95cUxOc0JsUE94Q3hKY3JlSWp3LXRJdnFkQXRUb3R2MVU4cmNDYldIOGhqUThYY20tMkZYNWVqaDJzU0s2bUxaU3NJVVVxNkd1YXFNdDNTdHRuNU1Nb2hJalpzcTRZbU5vX2txSlNkczJ3bGpXb05qSkJpc0hjWUlqTm1yQmlkTjlVYk1XbzNMc3pmb3BlYVlna0dZUWwzSUdvT3VjVDJ3RjRuS0x5ZEZ1ckxNRDVPWUljOHlfeS1RdXIwNGV6VXEzR0xmNjA2QXN5eU9wMEdndklnRkl4NzFZSzhIcVlsckdEU0N1MjA4?oc=5",
+      "source": "Medical Dialogues",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-14T04:21:32+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Eli Lilly's Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound in Phase 3 Head-to-Head Trial Medical Dialogues",
+        "published": "2026-12-13T05:00:37+00:00"
+      }
+    },
+    {
+      "id": "news-203e29711f61",
+      "kind": "news",
+      "drug": "maritide",
+      "what": "146 Phase 3 trials hit primary completion through January, led by MariTide",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSEljakFmOTJaTmpmSGZlaGxXREpkWWpZQVBxTjBnVE5SLXVzXy15cEFwa3R6WE5ZdEtKbXhDekdvdkFwS3hQU2QzNVUxSm00RW9DUHZOTGJFSnZBZ0plalRRYUkzZlB6QW1tSlNSemxVT1JFeTA5Tm5XYVE0eFlMQzVMbW9IeGtROXpaRHpLRkNjNXFONjBzME1ETm9ZZW5KNEFWdmxSVlJnVlVkZDZnc3pnS3lHRkx3b2ZVQnBiV3NRem1zQ1VKV2RKWUtTbDhHXzFiaDNMRGJnc0tTRi14Sk1zTE4wbFJKdVE?oc=5",
+      "source": "MLQ.ai",
+      "why": "An antibody-based shot designed to last long enough to be given monthly, or possibly every two months.",
+      "topic": "",
+      "found": "2026-12-14T04:21:32+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "146 Phase 3 trials hit primary completion through January, led by MariTide MLQ.ai",
+        "published": "2026-12-13T20:52:38+00:00"
+      }
+    },
+    {
+      "id": "news-74bea662b9f1",
+      "kind": "news",
+      "drug": "ivonescimab",
+      "what": "Summit Therapeutics (SMMT) Reports Positive Phase III Ivonescimab Data, Is 17% Undervalued Enough?",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQT014cHdiMnNNaWFBV0hfTTZ1WXpRWmx6YUtxZGdGS3R3SkdKdC1rRE9nclo5eEVILWQ4MnZ3MWozcHZaRTkxWWkxSUJPTG1RcEVMRm9LQ0JkRnF5S0tveEd3aG5qV3NJalNhZ0xtLTFBMXZiY0dEZWtYdFVzNExNb043YVJISWRLT3VseVo0ek9JX1J5Q2pHakkyNnUtd1BONTNLNWx4MjMtdDVfWVVYT2JqZkRzcTVzWWVvdkhuRDJzNm1zYjhsSFFrVElFZ0U2cXl0b0pzVjJJazBxYVdCTzJUVmV2TklF0gHuAUFVX3lxTE1QbHlGYkdKcWpENW1BcjcxcVBESkZBTHVPSmpWM3JqdlRZQS1ZYl9ZenVTb0dmUEFSejkzd1ZKdjFwOXN2TEFsMXhpdWhDeHBkQkFZdjZCQU5IZERYcTVxMmdycUhNVFhJVThlRkw1aWZfWFA2NHdJMGxpejVqc21BOV82RXhNQ0tyRDlFaWVSTnozYXFXOVdVemozTWV3RDktM2hQbFNVVFZzcXdEZFJHYV91VWllUnBTeXAzWVRhcTE0UUo0V19FNG5ycjgwVHdkVGtWOEZ5UEpvclh1U0NxMm9TcWQ4SW9lZjlreWc?oc=5",
+      "source": "Simply Wall St",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-14T04:21:32+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Summit Therapeutics (SMMT) Reports Positive Phase III Ivonescimab Data, Is 17% Undervalued Enough? Simply Wall St",
+        "published": "2026-12-13T06:15:56+00:00"
+      }
     }
   ],
-  "errors": [
-    "Google News"
-  ]
+  "errors": []
 }
