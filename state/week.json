@@ -1,6 +1,6 @@
 {
   "started": "2026-12-15",
-  "updated": "2026-12-16T06:29:52+00:00",
+  "updated": "2026-12-16T21:41:06+00:00",
   "changes": [
     {
       "id": "news-349818c08be7",
@@ -64,6 +64,51 @@
       "extra": {
         "summary": "FDA Approval for FOUNDAYO issued to ELI LILLY AND CO Quantisnow",
         "published": "2026-12-15T15:52:36+00:00"
+      }
+    },
+    {
+      "id": "status-NCT07114315-ACTIVE_NOT_RECRUITING",
+      "kind": "trial_status",
+      "drug": "ivonescimab",
+      "what": "Ivonescimab's mid-stage trial finished enrolling patients.",
+      "url": "https://clinicaltrials.gov/study/NCT07114315",
+      "source": "ClinicalTrials.gov",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-16T21:41:06+00:00",
+      "tier": "top",
+      "extra": {}
+    },
+    {
+      "id": "news-792ada06f77d",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "European Commission approves Foundayo with orforglipron \u2014 Der Spiegel",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2lCSzFiUC1ZSHVObU8tdnBrU1ZaMWl2RjJQZ0tpdjZwc1lCN0NYQXJtRjU4NlNqMFhPSWdxWkpyRGVTano2dkVzek9DV0UwXzExQ0xFQ0Z0OUJkNW1uMTZmZ3BKbkxUS2J5Z2E3UEFkMmNCNU00TjBrZy0tRk8xQmpzSHQ3bmRYcXN2MkhLODJ2dDdIQnp5akhDV2oyVmFjcml1dQ?oc=5",
+      "source": "UA.NEWS",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-16T21:41:06+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "European Commission approves Foundayo with orforglipron \u2014 Der Spiegel UA.NEWS",
+        "published": "2026-12-16T16:34:01+00:00"
+      }
+    },
+    {
+      "id": "news-85d490340096",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Eli Lilly (LLY) wins EU approval for Foundayo GLP-1 pill",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wX01hdzVMMlRYcEI3dF9CNGYxWEl1N2lzSFpRRWkxVFFzUlBEU2hiTk1JRUxCSmNLMWJnODFDd1J0d0dmX1BwdXFmRlF5Z19NV3hIU3FCYVRMd0Fhb2g2TVotMTQzVi0tandyS0pNNTlMTnlSQUItMEN2SQ?oc=5",
+      "source": "Mugglehead Investment Magazine",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-16T21:41:06+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Eli Lilly (LLY) wins EU approval for Foundayo GLP-1 pill Mugglehead Investment Magazine",
+        "published": "2026-12-16T16:07:06+00:00"
       }
     }
   ],
