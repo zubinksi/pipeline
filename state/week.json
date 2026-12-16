@@ -1,6 +1,73 @@
 {
   "started": "2026-12-15",
-  "updated": "",
-  "changes": [],
-  "errors": []
+  "updated": "2026-12-16T06:29:52+00:00",
+  "changes": [
+    {
+      "id": "news-349818c08be7",
+      "kind": "news",
+      "drug": "semaglutide",
+      "what": "Oral Semaglutide 25 mg Approved for Type 2 Diabetes",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQjQ0WEZ5WVUzb3ExbUtiYnIyQmtyX2F4R1Q4RWJ0R0twaTA2aXlKMTFUaXhvNmpRZU0xaGkxQ19ReGxSSjJEQ3ZPaGJmZ2NETVlNOFp4RUVDU1dJN0FrYk1ydlcyS0sydm95X1QzUVp1aXlGN2lwUF9zdDFSUkJmTE1Sby1Damc?oc=5",
+      "source": "HCPLive",
+      "why": "The first of the new weight-loss drugs: a weekly GLP-1 shot, now also a daily pill. Sold as Ozempic for diabetes.",
+      "topic": "",
+      "found": "2026-12-16T06:29:52+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Oral Semaglutide 25 mg Approved for Type 2 Diabetes HCPLive",
+        "published": "2026-12-16T00:04:41+00:00"
+      }
+    },
+    {
+      "id": "news-4f275e1f38ea",
+      "kind": "news",
+      "drug": "semaglutide",
+      "what": "Novo fails to stop Indian rival selling generic semaglutide pills",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTWZTWm9IbEljalRYdjR1MjJMckUxYTRMeVRDdVhxb01UbVJ2bHJsVnY1eDhNWEs2cVZUMUQ2N0d4M1dPSkFjUnBMMTBBVmlDRGgtby1MQi02WjNGcmRLRE9VV25Ebi03ZFJNR1c3TF9qbWd5ZXd1QUpuMW1ncFBIQk9KeHVVcTlfZUNIbGZMMHNhUkc1VkpkNnFjYU1YU1hoU0dyNlppaFBfVjh2UkE?oc=5",
+      "source": "Life Sciences IP Review",
+      "why": "The first of the new weight-loss drugs: a weekly GLP-1 shot, now also a daily pill. Sold as Ozempic for diabetes.",
+      "topic": "",
+      "found": "2026-12-16T06:29:52+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Novo fails to stop Indian rival selling generic semaglutide pills Life Sciences IP Review",
+        "published": "2026-12-15T17:43:39+00:00"
+      }
+    },
+    {
+      "id": "news-7f9672c1d4e3",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "FDA Expands Approval of Oral GLP-1 Foundayo for Type 2 Diabetes Treatment",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMGFXWmx2S2NkR25jT1N4VF9Ib0lzR0Nta1dDR25SUnZzZEc4R3l0OHV4RnoyVjhHcHRXQmlVeUpLZlY5ZmhOWTdyYnp4TF9FRXNZVW00WW1IcEFyYnJCd193dGljdk1SV2o3QjRueUltTEZWYVNUQ0x0QzRMdWNUMDBhVXVyem80MHdMMXJxSXNGNzQ?oc=5",
+      "source": "Healthline",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-16T06:29:52+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "FDA Expands Approval of Oral GLP-1 Foundayo for Type 2 Diabetes Treatment Healthline",
+        "published": "2026-12-15T20:17:29+00:00"
+      }
+    },
+    {
+      "id": "news-c7ed322e62f8",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "FDA Approval for FOUNDAYO issued to ELI LILLY AND CO",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2c2SzdxSzFmaEpkNjlSTlVzUkNMMmRUdFo4dDViNkRtX1E0R25VVHlKTHlld29ZMDdjTUJVY1B0ZnFGcEJRVmRWX0VJMUZlNmdUbUhLQlByNUloQmlCMFpXX0pnN3paZzQ4cGNIenRXNDgtX3FNRjJ4ekUtcHNaWjhfdzVaYU0wdkswdF95ZDBpcTlSa1hGMHY0OA?oc=5",
+      "source": "Quantisnow",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-16T06:29:52+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "FDA Approval for FOUNDAYO issued to ELI LILLY AND CO Quantisnow",
+        "published": "2026-12-15T15:52:36+00:00"
+      }
+    }
+  ],
+  "errors": [
+    "Google News"
+  ]
 }
