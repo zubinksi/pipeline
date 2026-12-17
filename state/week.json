@@ -1,6 +1,6 @@
 {
   "started": "2026-12-15",
-  "updated": "2026-12-16T21:41:06+00:00",
+  "updated": "2026-12-17T18:21:47+00:00",
   "changes": [
     {
       "id": "news-349818c08be7",
@@ -110,9 +110,129 @@
         "summary": "Eli Lilly (LLY) wins EU approval for Foundayo GLP-1 pill Mugglehead Investment Magazine",
         "published": "2026-12-16T16:07:06+00:00"
       }
+    },
+    {
+      "id": "status-NCT05689853-ACTIVE_NOT_RECRUITING",
+      "kind": "trial_status",
+      "drug": "ivonescimab",
+      "what": "Ivonescimab's mid-stage trial finished enrolling patients.",
+      "url": "https://clinicaltrials.gov/study/NCT05689853",
+      "source": "ClinicalTrials.gov",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-17T18:21:47+00:00",
+      "tier": "top",
+      "extra": {}
+    },
+    {
+      "id": "status-NCT07357220-RECRUITING",
+      "kind": "trial_status",
+      "drug": "ivonescimab",
+      "what": "Ivonescimab's mid-stage trial started enrolling patients.",
+      "url": "https://clinicaltrials.gov/study/NCT07357220",
+      "source": "ClinicalTrials.gov",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-17T18:21:47+00:00",
+      "tier": "top",
+      "extra": {}
+    },
+    {
+      "id": "news-d1f0283251cd",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Most Patients Starting Tirzepatide Stop Within a Year, While Few Reach the Highest Dose",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1V6RndzSmJKeThiOFJ5Y1hfOVBKWWhvcUZ0TzhEcmxGbVE5ZUZGYjFHRUowRWtjeExkU3BuMnlMRTF0dGFsbjQ1VVJCSWRfZUM1aGdSU0l3c3h5UFhxbnNpMlFzcW1TdjUxYXdxb05xZjRqNzkxQUlsZ3h0WFlyb1ZEM2FMTWFoeEE?oc=5",
+      "source": "Medical Daily",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-17T18:21:47+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Most Patients Starting Tirzepatide Stop Within a Year, While Few Reach the Highest Dose Medical Daily",
+        "published": "2026-12-17T17:10:32+00:00"
+      }
+    },
+    {
+      "id": "news-8b1457c648e0",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "GP 'don't change' warning to anyone on Mounjaro or Wegovy over Christmas",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTk5mb0RCSHdnSTlteHRPWTlKOFVnYkJSRW5xd2Z5Sk9JTUFhY2tPczFKWmFIblpWT3NfZVV2ejFRUHpyR0FWRHJEQnZnd2hTX2JRcWdnYVNtcEloMldBVl9BX00tUUFOQm9rUEtiX1R1S0hwMVR1ejNFbVAyYjlKatIBhgFBVV95cUxNYjkyT0VzTWJveFNrTUtfdkRRM1pXcUtxN2JhcUpQR2I5ME9YOXFqNmZDcDlrWVR6RDlqLTI5YzVkYmZGeWphcHRscC12bnduek42WlUxV1ZQUDRCeXpJUnRKSkhmeS1TdEtTRkRWZ3FIb2pSOEhHckM5YVlaZEVGbjJPcjdZQQ?oc=5",
+      "source": "The Mirror",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-17T18:21:47+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "GP 'don't change' warning to anyone on Mounjaro or Wegovy over Christmas The Mirror",
+        "published": "2026-12-17T12:33:00+00:00"
+      }
+    },
+    {
+      "id": "news-49096cbd8824",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "New nausea, acid reflux and vomiting warning to anyone taking Mounjaro or Wegovy",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaXY3WXY3S3hwTC1vNE1kenR1QUZwZEs1dGFyQlpBUGpqVTEyVVRSZUZLLWFsUGpKbzV6Y1FyWFl3TXFKczlGSzJZal9JZ3lyQWl1cnRhdU93UnVCVnB6M3YtcDRuWVVaTTZMVndlYUxvVGVUN3NzNDhrZ2dFR0hnWnNzVdIBiAFBVV95cUxNc0VoRTBpLTl4NXFqZ0xva09TN0RhMDZkZGxuQTZCSnRGbmN1LVB2dVNEcTgxdnI5NXI3dXBHd0YyWTVmeGxWWWtSWlpfcEtSTWwwSTVCY3Q4aHNsbTNGalpSVXZSTERJRzlBSll1MURPX0tDMGh5YlQzaGhTOUhXSnEyMzVjeGIw?oc=5",
+      "source": "The Mirror",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-17T18:21:47+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "New nausea, acid reflux and vomiting warning to anyone taking Mounjaro or Wegovy The Mirror",
+        "published": "2026-12-17T10:21:00+00:00"
+      }
+    },
+    {
+      "id": "news-688d76a54822",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Lilly\u2019s Foundayo secures EC approval in weight management, T2D",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEpTdGhFY0F2U25WM0pSV2pxMDVPcEh3aXRJTXZMWkcxaWtPcEcwT1dhV1FleF93ME1sZS1vU0QwV0lvWUVqVVg3TlJmSjFHbDR5WWtkS0xwZVhpWVVQbDNaOFJXMkFnTnh4UTMzZ0tSV0hHQUdNcDVMZTdVaVFsWlV1WkFXaFdpZzlyT2twRVlLRkxOQ0Q3VWJpdw?oc=5",
+      "source": "Pharmaceutical Technology",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-17T18:21:47+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly\u2019s Foundayo secures EC approval in weight management, T2D Pharmaceutical Technology",
+        "published": "2026-12-17T16:45:34+00:00"
+      }
+    },
+    {
+      "id": "news-63988c4677a4",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "LLY Secures EU Approval for Foundayo in Obesity and Type 2 Diabetes",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0dPWkFlbzhmeHRmbHY2NVVPcGFSaFhrbkFZdTRBUFA4RTJ4TXZ3LVh5RVBRM0hQdG0wYXFFakV6MWQ3U0ZJc1drSV9HQkx1TmZnSUtzRmJhSlF5NU9JUFUxNTFQQUlPYlR5blVoNHlpLWRmMGFCYmVNd3JpcDFFMFBiWjQxOWpqaC1FWGt2OUxoeFJscTlzZmZCMVVmbXhfNHlPUEt0RnJ4REJR?oc=5",
+      "source": "Zacks Investment Research",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-17T18:21:47+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "LLY Secures EU Approval for Foundayo in Obesity and Type 2 Diabetes Zacks Investment Research",
+        "published": "2026-12-17T14:37:00+00:00"
+      }
+    },
+    {
+      "id": "news-eb82005d38ba",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Eli Lilly (LLY) Ends Oncology Partnership As Foundayo Wins Wider EU Approval",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSG0xTFgyLXFPUS1BdVFDQWJ6SVpIWlNnRkxmUmRDLTVidEo5Z3h0ZWRCQjZGVXZWUlh6OUh4MWFhejJlUjk4bC1vQnhZZ3FoRVBmTmtpRHEyQVpwWkpTdzJMZDNsMERKVjk2UDM1LWN0VTZZUURUakhDWGhmdHZKVHBkZG9zR1V4YjhDNVlCeU8zR3ltTDFlZm0taGlhdEhoeEpsbU1tSUhUX1pJWTZ1d0dDeFZsd09JYnhIRU5WN0VlQUFHcFNJRy1mSkFMeWNtZzI2NzIxVdIB3AFBVV95cUxPYkFQV2J2djZwYnoydDVzX0pwRExScU95cy1fRnphV0pLajRSLXctd08zNnNRVWEwaTBQaDhDQzRDbEx3TnRESjRiYTNlU0VfVzd6UVR0MXRhZ2JydVI2dXYtNl83VGN6dDBINmlMbHZBUmY3bUprTUhTMU9mVjhONHZRU2NEY01iLVhnNWp0ajF1T2JjNTNCN0dKd1ROUFU4cGlPTFU1X3NxR1J2TURJT0NzcWJBMlIyV2dUZTU4anMxc0Vwd3BwY3NNVE1MSGFySl96cHpfMHFWNTF2?oc=5",
+      "source": "Simply Wall St",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-17T18:21:47+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Eli Lilly (LLY) Ends Oncology Partnership As Foundayo Wins Wider EU Approval Simply Wall St",
+        "published": "2026-12-17T12:13:14+00:00"
+      }
     }
   ],
-  "errors": [
-    "Google News"
-  ]
+  "errors": []
 }
