@@ -1,6 +1,6 @@
 {
   "started": "2026-12-15",
-  "updated": "2026-12-17T18:21:47+00:00",
+  "updated": "2026-12-18T18:04:15+00:00",
   "changes": [
     {
       "id": "news-349818c08be7",
@@ -231,6 +231,170 @@
       "extra": {
         "summary": "Eli Lilly (LLY) Ends Oncology Partnership As Foundayo Wins Wider EU Approval Simply Wall St",
         "published": "2026-12-17T12:13:14+00:00"
+      }
+    },
+    {
+      "id": "status-NCT06297603-COMPLETED",
+      "kind": "trial_status",
+      "drug": "retatrutide",
+      "what": "Retatrutide's final-stage trial finished.",
+      "url": "https://clinicaltrials.gov/study/NCT06297603",
+      "source": "ClinicalTrials.gov",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {}
+    },
+    {
+      "id": "status-NCT07877194-RECRUITING",
+      "kind": "trial_status",
+      "drug": "ivonescimab",
+      "what": "Ivonescimab's mid-stage trial (SMT112-216) started enrolling patients.",
+      "url": "https://clinicaltrials.gov/study/NCT07877194",
+      "source": "ClinicalTrials.gov",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {}
+    },
+    {
+      "id": "status-NCT07560124-RECRUITING",
+      "kind": "trial_status",
+      "drug": "ivonescimab",
+      "what": "Ivonescimab's mid-stage trial started enrolling patients.",
+      "url": "https://clinicaltrials.gov/study/NCT07560124",
+      "source": "ClinicalTrials.gov",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {}
+    },
+    {
+      "id": "status-NCT05184712-COMPLETED",
+      "kind": "trial_status",
+      "drug": "ivonescimab",
+      "what": "Ivonescimab's final-stage trial finished.",
+      "url": "https://clinicaltrials.gov/study/NCT05184712",
+      "source": "ClinicalTrials.gov",
+      "why": "One antibody that does two jobs: unleashes the immune system (PD-1) and starves tumors of blood supply (VEGF).",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {}
+    },
+    {
+      "id": "news-9e4d4091f1af",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Eli Lilly's Zepbound to 'Reign Supreme' Over Novo Nordisk Despite New Weight Loss Drug Approval: Analyst",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZUdBcHVpQmVsNUFGQThKdVNUcjJXYjBieHNxNWEwT19zRml1cUdfN2RyQUtCWGp3cWNScUszRG01NWIxVWxQRHQ4UUFjakQxQ0VyMXB4dE8xSHFhWWswb2thZXZDWklTaElYbEpYbTZHdl9yMUF0QmhEX1RnOFBCa0dGQlFFOTJTR3BzVWp5WVk0UlJiSUt5SXAyaWNRMDBLeVhNelNORjdfdGExUkdPUVNxeWlBQTM3TlE3a3MzUjgxTHRFcWJmcVRPdF9lUzJDLTBXVVZGUXpGcEhlc25IdVJlX2FkdzZfN255M0tIVTk2U2ZNR1lSNGJfMUdoZmlrUllFR2x0aw?oc=5",
+      "source": "Benzinga",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Eli Lilly's Zepbound to 'Reign Supreme' Over Novo Nordisk Despite New Weight Loss Drug Approval: Analyst Benzinga",
+        "published": "2026-12-18T16:50:30+00:00"
+      }
+    },
+    {
+      "id": "news-6a7056aeb9ff",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "People Lost More Weight With Retatrutide Than Zepbound in a Phase 3 Trial",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmZ3bTNrQ21UUlNRblFaNEVlOHRwQ0MzRnFWYy1HTEgwTy1PR2lFZ3E3OVJxalBRcGplUjl6XzUyTkZQVFNHOHZWVmRORGlKRTEwYzZPQm94bTJCSk10bW1YM0VSY2hZU0wtbFliRkIzTWN4RlBkSWlGUFN3bHhrSWZ0Q0s?oc=5",
+      "source": "Verywell Health",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "People Lost More Weight With Retatrutide Than Zepbound in a Phase 3 Trial Verywell Health",
+        "published": "2026-12-18T15:08:45+00:00"
+      }
+    },
+    {
+      "id": "news-086317f88d44",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Pharmacist nausea, vomiting, constipation warning for Wegovy, Foundayo, Mounjaro",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUjZvVVg3QzY5X1Y1OG5VOGI1NDN3cXFBTTh5N1pfU0VYX0hQUG9FaVBNLU9NTHdaX3BWWHh1THZaejg0d1FseDBxcDVSUVdWUHpaaDhYZ1lNN0pBQTZFRE1lTU40NEUyMU1aVXpRUk1YaEdVTi1OdENaUlNOYkVad3V4cHhrQ0oyR05ZZG4wcnh1Ry1ZRnNlTdIBngFBVV95cUxPZXBDMS1yWXp4Y1lFSDhPOTZfeHBPb2ZTbTlkWDN2Y0JYSXlGTGx5Q1VPRTFIZWlZNjJteDl1Y01zb2VQcm1fSjMyY1hJOGRLNkY0a0lGd0VsamN2b0JEZk9fbEh6MUVuNWN3MDl0U0VkYkc4LTJGazZkSE1tWlpoMW1sZl9VUDRob2ZlRGtNcUdvdEo1ZXNaTW5LZ1NSdw?oc=5",
+      "source": "The Mirror",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Pharmacist nausea, vomiting, constipation warning for Wegovy, Foundayo, Mounjaro The Mirror",
+        "published": "2026-12-18T14:22:00+00:00"
+      }
+    },
+    {
+      "id": "news-a8adc31db753",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Wegovy, Saxenda, Mounjaro warning over increased risk of nausea, vomiting",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXc4anRKSTVaNEFyb0UzZTVDNUFULWZSeUJlZWV2R01KSE4wU0ZmQ21lS2RxQnJ1T3c3X3BlYWFaV2tzNFhqNF82ZkQ4MDk3VFlqVVlpWGVzMUNQVjVjc1libm5CLWRZOW1lY2tBMUd2RWllbkN6alJkOFJQcmZYald6czdzamt5aFRLZWEtSTZnVXMxUnfSAZsBQVVfeXFMTkVKdzZyZHl0V05UVnFmR1RwZzZkRG01MTF6eG1zRWY1bDBTMy13WnQ1amhZdnhkQWlBRGI3WFpCZ0hNZjY4WHRxVUVIaU0xUDU3enhra0J6Y1R6WFAyV0kzaWhyd0RrMHhVM0JpZmU0ZFVHRDJDNUlvZ243MVM4WHZOVC1LeTJyQUVuUEk0bWwzMzJWcjI3dmRwVVE?oc=5",
+      "source": "Daily Express",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Wegovy, Saxenda, Mounjaro warning over increased risk of nausea, vomiting Daily Express",
+        "published": "2026-12-18T14:14:00+00:00"
+      }
+    },
+    {
+      "id": "news-80dc026c387f",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "New 'combo' jab 'better than Mounjaro AND Wegovy' with up to 30% weight loss approved in the US",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOHVRa0Z0M0hWM2cwb0ZKbHZJTWl5REZYMC1JdWpibUlZQmZnaHRvNVF5UTdfakZIVjdVTDNUb190aGhJYk9Jdmp3UHI4dWpJOHdsaWxfTGZCTkZ6U2J4NTZqWjRMejNXb1IweEdqSE5UQ3N2MWVBaXRYNk1PaHhEdGdaaXJVU28wemtCZXZQbUg?oc=5",
+      "source": "The Sun",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "New 'combo' jab 'better than Mounjaro AND Wegovy' with up to 30% weight loss approved in the US The Sun",
+        "published": "2026-12-18T12:20:00+00:00"
+      }
+    },
+    {
+      "id": "news-4138a49e4a0f",
+      "kind": "news",
+      "drug": "semaglutide",
+      "what": "FDA Approves Semaglutide-Cagrilintide Combination for Obesity",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORkVlaFZ4OW1BTE1ISFBYZWZHRlpZWVRCT3N5TnZ6X2JNYUllYVdCTllBc1k5OS1QMDBudmhRQlVsT2RHS3gyVzR4eS00dDVkRGdGZXZ0emdxSi1mUnV1Z1RKaFI0cE1PLTZJSUZEcWVDODFtcnE4WlRrN3lEMXpxNEhzY0VNc3JkbnZBTnM2azBVbkppd2ZzZ0tTODM?oc=5",
+      "source": "Pharmacy Times",
+      "why": "The first of the new weight-loss drugs: a weekly GLP-1 shot, now also a daily pill. Sold as Ozempic for diabetes.",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "FDA Approves Semaglutide-Cagrilintide Combination for Obesity Pharmacy Times",
+        "published": "2026-12-18T15:16:43+00:00"
+      }
+    },
+    {
+      "id": "news-f40001c2a91e",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "Lilly\u2019s retatrutide produced greater weight loss than tirzepatide in topline phase 3 TRIUMPH-5 results",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbW91YmlxYUR3TkFscHRmU21wbnF1RlhIdklSZzN0SjJRWXlQWEI1aWJFNGRfQXF2QWNlTHc3YXQxVXV4NmdPc1h0c0c3dmJmMmVRV0M4ZTdyZjNsRkdrQnJ2YnZIN000NjRKSGJkV0lhZk1SNS1JX3I4bV9pa1k4TWtTblFIeE1vUy1KQUlJd1NJZjAwcGR5N0tUa0J2WGZ6UmtKOGduZVhMa1JEejFqbXlneDB2amhxZjQ3bWNMY1owZFVLSGJCRms3UmV2aEU?oc=5",
+      "source": "2 Minute Medicine",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-18T18:04:15+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly\u2019s retatrutide produced greater weight loss than tirzepatide in topline phase 3 TRIUMPH-5 results 2 Minute Medicine",
+        "published": "2026-12-18T11:16:25+00:00"
       }
     }
   ],
