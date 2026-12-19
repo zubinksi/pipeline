@@ -1,6 +1,6 @@
 {
   "started": "2026-12-15",
-  "updated": "2026-12-18T18:04:15+00:00",
+  "updated": "2026-12-19T17:34:56+00:00",
   "changes": [
     {
       "id": "news-349818c08be7",
@@ -395,6 +395,38 @@
       "extra": {
         "summary": "Lilly\u2019s retatrutide produced greater weight loss than tirzepatide in topline phase 3 TRIUMPH-5 results 2 Minute Medicine",
         "published": "2026-12-18T11:16:25+00:00"
+      }
+    },
+    {
+      "id": "news-994ed6650410",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Eli Lilly\u2019s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnh3WmZhaHVLUnFZSHBnTHRURGhRUU5XUUVHejFkM1pIbjNmM2V6MFJVVjBYZ0NWb2dqYmpzYmhuaHA1S3RqYzBuWlZYLWNHZXdBOE45NWhRYm9pWm9KeHItOTRNUS1KXzBKUG1na2E2b3RyVmRESVN1R0RhbllyREU3ZEppR0dSREVLTmNob29kTkIycC1HLW5BVV9WZ1NBcHpVclo0SjhYQVZmMzVGTl81ZDRSTXJ4UU1iMlRCMnZfMlE5YmxjUnBRTm0?oc=5",
+      "source": "2 Minute Medicine",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-19T17:34:56+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Eli Lilly\u2019s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial 2 Minute Medicine",
+        "published": "2026-12-19T12:22:30+00:00"
+      }
+    },
+    {
+      "id": "news-0f51a90519aa",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Foundayo, a new pill for type 2 diabetes, has been approved",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5",
+      "source": "voz.us",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-19T17:34:56+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Foundayo, a new pill for type 2 diabetes, has been approved voz.us",
+        "published": "2026-12-18T19:07:24+00:00"
       }
     }
   ],
