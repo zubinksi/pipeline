@@ -1,6 +1,39 @@
 {
   "started": "2026-12-21",
-  "updated": "",
-  "changes": [],
+  "updated": "2026-12-22T19:53:37+00:00",
+  "changes": [
+    {
+      "id": "news-d37caa3074f8",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Warning to anyone thinking of starting Wegovy or Mounjaro to lose weight in 2027",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcWM4ZW5rYnU4dnZBT3ZIa1ZDRUVmTEFQcWU3ZVJyaFMzTnBrMkE5SXFVNFFIOFI3dzB2NHM0Q01IWTZhd1hILU9mckZNeG1Pd3dxVGxSQzJ4MVVweEI4MmJBZUlWRmFBSmcxck9pcXJrbUs3NVRLeXM5RUx3ZGV1cGhNVkZJSjhMUVZZNTVB0gGTAUFVX3lxTE54V3BWbEx2bW43V1RDUjNEVmktSklQWkozLWpZTzJmcmFXQWtpNEIxSmZUajE3WVRoVWpxaENCUU5XVlV4enFuTk9RQVpTakFDTVAwN19Pem1UTk1qOHUtSno1ak5FYVI2R3FlWFRjMG5oWkdWeGhnZnBObXlBS1pMR3cxV1kzRHdJOHZRbFVyYTltNA?oc=5",
+      "source": "The Mirror",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-22T19:53:37+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Warning to anyone thinking of starting Wegovy or Mounjaro to lose weight in 2027 The Mirror",
+        "published": "2026-12-22T15:00:00+00:00"
+      }
+    },
+    {
+      "id": "news-1fdf82eb270f",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "When Could Retatrutide Hit The Market? What We Know About FDA Approval",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wdWFVOWZRai12ZG1tdEx1VzdhZzNNNDRjS1lkMzFYOUdYdEl6d3RpM0hUaVJXTHFRZ25iVkE0cWdCSE1aVnVvZ2NkSGRFZjVpb3l2akpCTmZiMHZoQWgtWUg3amdBM2JZZWlFdW0zOEt5Zw?oc=5",
+      "source": "Blavity News",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-22T19:53:37+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "When Could Retatrutide Hit The Market? What We Know About FDA Approval Blavity News",
+        "published": "2026-12-21T23:51:34+00:00"
+      }
+    }
+  ],
   "errors": []
 }
