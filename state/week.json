@@ -1,6 +1,6 @@
 {
   "started": "2026-12-21",
-  "updated": "2026-12-23T19:33:33+00:00",
+  "updated": "2026-12-24T19:29:30+00:00",
   "changes": [
     {
       "id": "news-d37caa3074f8",
@@ -48,6 +48,86 @@
       "extra": {
         "summary": "Diabetes Dialogue: Glemway Approval Adds Amylin to Semaglutide for Obesity HCP Live",
         "published": "2026-12-23T17:04:43+00:00"
+      }
+    },
+    {
+      "id": "news-8b43b771bd22",
+      "kind": "news",
+      "drug": "orforglipron",
+      "what": "Lilly\u2019s obesity drug Foundayo approved in Japan",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUENwN1h4NFlPRXVvUjN4RWZYOG5qZzZEMnpJN3FhVkRLV25zaVlVa2RUTjZrbS14ZzI4NWVEdGE2SGFtUjMxV0swMnYzaFFoRzcxOENjczRXZnlldjRPQU9FSjBINFA0UWFqVi1WUWI2VFpVbWpkVmk1NkhtNWczRXp4VzVGc20yeUNvX244RjlkeVZT?oc=5",
+      "source": "The Pharma Letter",
+      "why": "Lilly's GLP-1 pill. Unlike other GLP-1 pills it doesn't need to be taken on an empty stomach, and it's easier to make in bulk than shots.",
+      "topic": "",
+      "found": "2026-12-24T19:29:30+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly\u2019s obesity drug Foundayo approved in Japan The Pharma Letter",
+        "published": "2026-12-24T15:03:26+00:00"
+      }
+    },
+    {
+      "id": "news-061fc676bcfd",
+      "kind": "news",
+      "drug": "donanemab",
+      "what": "Eli Lilly's Kisunla Clears South Korean Approval, Setting Up Two-Way Alzheimer's Race With Leqembi",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5WUtkR2Y4b0t0U0RvekFxTDFKYTkxelItTFJOcV9yUS1JMzlWcjVoM0lPbnpVZ1VWMDhNYnMwSUY2MTBNZnVqOEJiWFRaRG5wcWVwcmJoOFlJRUxDUW9wa1NvWHM5Y1NzMmZ5Q216TFJtYUROWmc?oc=5",
+      "source": "BigGo Finance",
+      "why": "A monthly infusion that clears amyloid from the brain in early Alzheimer's. Treatment can stop once the amyloid is gone.",
+      "topic": "",
+      "found": "2026-12-24T19:29:30+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Eli Lilly's Kisunla Clears South Korean Approval, Setting Up Two-Way Alzheimer's Race With Leqembi BigGo Finance",
+        "published": "2026-12-24T11:08:49+00:00"
+      }
+    },
+    {
+      "id": "news-fc72d5af4604",
+      "kind": "news",
+      "drug": "donanemab",
+      "what": "Lilly's Kisunla approved in Korea for early Alzheimer's",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94dUhfU25oTVRtQlk0SGY4Q3BKdzhoOEVCQXRGM09zaExlWTFnVUNUbVdxRDZLLU5IekRzUnUwNE5GbTFwY0JOLTdTMzlOOGZCV3VsRkxEenIwMkZ6aDFGYTRiek5wOUNCd1lMRnFn?oc=5",
+      "source": "Korea Biomedical Review",
+      "why": "A monthly infusion that clears amyloid from the brain in early Alzheimer's. Treatment can stop once the amyloid is gone.",
+      "topic": "",
+      "found": "2026-12-24T19:29:30+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly's Kisunla approved in Korea for early Alzheimer's Korea Biomedical Review",
+        "published": "2026-12-24T06:07:34+00:00"
+      }
+    },
+    {
+      "id": "news-b74c5fcd6afe",
+      "kind": "news",
+      "drug": "donanemab",
+      "what": "\u201cTaking a Mother With Dementia to the Hospital Is an Ordeal\u201d...Kisunla Approved for Once-Monthly Dosing in South Korea",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UTEV3eFNyR2pRdjhTQU9USjB5TmJNRkx5WTlnb3V3SW5NMm4xV3JiLTVFVEZJeG4yeDlqcWhiR0h5NF9tYS1QMlBzYw?oc=5",
+      "source": "\ub9e4\uc77c\uacbd\uc81c",
+      "why": "A monthly infusion that clears amyloid from the brain in early Alzheimer's. Treatment can stop once the amyloid is gone.",
+      "topic": "",
+      "found": "2026-12-24T19:29:30+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "\u201cTaking a Mother With Dementia to the Hospital Is an Ordeal\u201d...Kisunla Approved for Once-Monthly Dosing in South Korea \ub9e4\uc77c\uacbd\uc81c",
+        "published": "2026-12-24T04:44:52+00:00"
+      }
+    },
+    {
+      "id": "news-0c00b4e1edd9",
+      "kind": "news",
+      "drug": "donanemab",
+      "what": "Korea approves Lilly's Alzheimer's drug Kisunla",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQckJfSTVfallwcUVubHdsWldOZFBKT3U5WWRtODRmd200bk02WktIODBQc0Q3dndQdkJHOGdENjJuMWtDT1NBdGFzM0lXXy1BVWM4b3RZVkxhMDFoX2ZMOFZ4anhGUFRBcko4NzBlZks2eEs3QjBSd3pzaUdrMkY5WtIBlAFBVV95cUxQRklQNE1obmZ2U3ZyUVpsWnNNc1JlRlNGSEx2NzA2R1dwYW5vb05kX1R4VkJMN1N1Q3ptaWEwYnBHM0hTTHRNc2gwbzNPQ0x5SDB5RE1rWGdOSW81MnhwV2lPTThKZ1RuOExlY2x5aC1lQ2xwNnJVUDlXTDdXbzNBUm5Ea0JpaFd6VHJ4Qk1UUnRoR09M?oc=5",
+      "source": "Chosunbiz",
+      "why": "A monthly infusion that clears amyloid from the brain in early Alzheimer's. Treatment can stop once the amyloid is gone.",
+      "topic": "",
+      "found": "2026-12-24T19:29:30+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Korea approves Lilly's Alzheimer's drug Kisunla Chosunbiz",
+        "published": "2026-12-24T02:39:00+00:00"
       }
     }
   ],
