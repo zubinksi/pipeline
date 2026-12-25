@@ -1,6 +1,6 @@
 {
   "started": "2026-12-21",
-  "updated": "2026-12-24T19:29:30+00:00",
+  "updated": "2026-12-25T19:17:11+00:00",
   "changes": [
     {
       "id": "news-d37caa3074f8",
@@ -128,6 +128,38 @@
       "extra": {
         "summary": "Korea approves Lilly's Alzheimer's drug Kisunla Chosunbiz",
         "published": "2026-12-24T02:39:00+00:00"
+      }
+    },
+    {
+      "id": "news-7fbd21d385bd",
+      "kind": "news",
+      "drug": "semaglutide",
+      "what": "Novo files US trade complaint to block semaglutide from China, India",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zTTFFa3hJM0RCVnV2NUV3Sm5ZM1BMQlFCWVpacFQwMHR0S2JSd3d2UmFWb0tlakJsd1hLWld6VEpNVVNXTTE3cGpmTW5rcDRkMk1fZXNlYzVKekZ2a2tIY1lMMk1tTmNWbmttUzB5UmR5TUtyTWNIbFpVZUR2Zw?oc=5",
+      "source": "AOL.com",
+      "why": "The first of the new weight-loss drugs: a weekly GLP-1 shot, now also a daily pill. Sold as Ozempic for diabetes.",
+      "topic": "",
+      "found": "2026-12-25T19:17:11+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Novo files US trade complaint to block semaglutide from China, India AOL.com",
+        "published": "2026-12-24T23:59:39+00:00"
+      }
+    },
+    {
+      "id": "news-77d358def6bc",
+      "kind": "news",
+      "drug": "donanemab",
+      "what": "Lilly Korea's Alzheimer's Drug Kisunla Approved in South Korea, Slowing Disease Progression",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tYnMtbGhtcUN4Rmh2YTRWYmJGblF0bUpVdkNmdldzUmlNVVRXc3JKQVpNeUFnNm1MN05WU25PMXlLZGZkVnM2THVlaU1pMmFDN0QtVktR?oc=5",
+      "source": "\ub274\uc2a41",
+      "why": "A monthly infusion that clears amyloid from the brain in early Alzheimer's. Treatment can stop once the amyloid is gone.",
+      "topic": "",
+      "found": "2026-12-25T19:17:11+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly Korea's Alzheimer's Drug Kisunla Approved in South Korea, Slowing Disease Progression \ub274\uc2a41",
+        "published": "2026-12-24T05:25:27+00:00"
       }
     }
   ],
