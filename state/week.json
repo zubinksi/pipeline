@@ -1,6 +1,57 @@
 {
   "started": "2026-12-28",
-  "updated": "",
-  "changes": [],
-  "errors": []
+  "updated": "2026-12-29T20:44:54+00:00",
+  "changes": [
+    {
+      "id": "news-9ce474994413",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "New Tuesday rule warning for Mounjaro or Wegovy from MHRA over side effects",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNVhXZVM5aEx1R01XcVZMQmNRYUN4Sm0tTnc0WTh2SGFQSzRJMDNFbGNTTG51YWY3ZXI2UFlzZ0VaXzBmbHBpU1RkT2FHZ2R5ZGJnYXJ1SHVWbExiU0lSYzEwV3ZRTmEybXlIbUxUbkktNUlqSF9hNjNsUGtGRld0QXJ2clE2Z9IBiwFBVV95cUxQeVpMY3FYanJhNWZKRkJDNWdrZWxsM2phejFtY3ZUdGpEbE5saklDd0k3RXEyd2xkT0xXVG5rUHZXZTFRZlNNa2otYnBKN2gzRWY5SEV5RjN5dDFWTFpldzlDU3JJT2s3VnZlckZjS01GME9LUmNUYjlNdjk3bVJzUjM0Q3kwa2poZ3Zj?oc=5",
+      "source": "The Mirror",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2026-12-29T20:44:54+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "New Tuesday rule warning for Mounjaro or Wegovy from MHRA over side effects The Mirror",
+        "published": "2026-12-29T10:48:18+00:00"
+      }
+    },
+    {
+      "id": "news-3375ee9f0f15",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "Lilly says retatrutide outperformed Zepbound in a trial and plans to seek FDA approval in early 2027.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3hKai1FMlZ4TG5hWTYxeFRiLVRUYVRaZ3VhWUFiME40TmZrSXo1eUZ4cWtkb0tlQUhoWE15bjZMUGFTNkNYV1BBUWFJTHRsWlRxYnYxeXYxNDduOEVrN2U0UFFxTVRpY3NYOFVkc2k2cnM3RVhkcFA2OTBMYkp0NnVsWU5kRFpodk1ldllR?oc=5",
+      "source": "Pluang",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-29T20:44:54+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Lilly says retatrutide outperformed Zepbound in a trial and plans to seek FDA approval in early 2027. Pluang",
+        "published": "2026-12-29T12:24:43+00:00"
+      }
+    },
+    {
+      "id": "news-180a39e9883f",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "Health Ministry issues warning against weight loss drug retatrutide after 2 women hospitalized",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV1hGQW9SSE96U25wQW9yNGVsZnlpa1dFYzJDOTlUMEFWYmFfRUw5WHlkWGZQejEzUFltWUpfUjVKaHlsMUFjR3hNRDhhcTI0TTNKdk5RN1VMTUkzbHc3NEFQdmtXUGJpMlBTVGdYMjdPT0E3Wm1OTVpxbTJzYmN6TzI1S2hlVFV4TDUxOElCaXNXdW9CVU9TYTNubDRBcHRyVGs5TURGQkN2OEUwRlhud1kyYXU3aHdJVHV3RVRjVzNNWk4yTmxHemxCWVRiRGJiYmlMQ1JoWQ?oc=5",
+      "source": "The Times of Israel",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2026-12-29T20:44:54+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Health Ministry issues warning against weight loss drug retatrutide after 2 women hospitalized The Times of Israel",
+        "published": "2026-12-29T10:20:13+00:00"
+      }
+    }
+  ],
+  "errors": [
+    "Google News"
+  ]
 }
