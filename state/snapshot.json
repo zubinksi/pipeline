@@ -190,9 +190,7 @@
       "url": "https://www.biospace.com/drug-development/silence-quiets-phase-iii-pace-for-lipoprotein-drug-seeks-partner"
     }
   },
-  "errors": [
-    "Google News"
-  ],
+  "errors": [],
   "fda": {
     "alirocumab": {
       "application": "BLA125559",
@@ -1700,9 +1698,44 @@
     "news-a0b9991c02fe",
     "news-92f9d1851e40",
     "news-60ed80b91d6a",
-    "news-98916fcf8cc8"
+    "news-98916fcf8cc8",
+    "news-48261e28ad75",
+    "news-ecd249d44c7a",
+    "news-18f93a0edc6f",
+    "news-4196e0b588cf",
+    "news-cf4a639f5f89",
+    "news-1b9061e8bdb3",
+    "news-377b3ea9db5d",
+    "news-eda196e23c44",
+    "news-48f4e3200314",
+    "news-f291414776bf",
+    "news-a104ad83a167",
+    "news-c9f329ab74ab",
+    "news-37e225ea07c7",
+    "news-8fe946dae0a7",
+    "news-d417c781812d",
+    "news-07a136e590ef",
+    "news-4eb35ec39b49",
+    "news-3807cfe24245",
+    "news-1b83d2b7b3a9",
+    "news-87fea26423c9",
+    "news-7cdaf20fe98f",
+    "news-8a3fd46172de",
+    "news-48acc924eee0",
+    "news-eb400059b739",
+    "news-f8604538c142",
+    "news-233ede7e1ff0",
+    "news-dbf06656ed27",
+    "news-f0f18be2c014",
+    "news-14206cc2f997",
+    "news-edace07b43c8",
+    "news-21505e2ef332",
+    "news-fbc5b25d6f00",
+    "news-29eefb1f0158",
+    "news-4d8b53880526",
+    "news-d2b27b95abac"
   ],
-  "generated_at": "2026-12-29T20:44:54+00:00",
+  "generated_at": "2026-12-30T23:33:30+00:00",
   "news_seen": [
     "news-f87d4dd7d1e4",
     "news-933f845c31b3",
@@ -2523,7 +2556,20 @@
     "news-96edcebfeccd",
     "news-96027c926acd",
     "news-633cf836c6a4",
-    "news-d9e08f59b558"
+    "news-d9e08f59b558",
+    "news-a42cf96d5579",
+    "news-c941b340f578",
+    "news-0beae27200da",
+    "news-e452333e83d5",
+    "news-34e0774cd659",
+    "news-cd82ff574281",
+    "news-a2484d32d56e",
+    "news-d7077dea25ed",
+    "news-d44e90a890ce",
+    "news-48e02ca91d58",
+    "news-940785cf0708",
+    "news-3962591dcdfd",
+    "news-23e5e9301cef"
   ],
   "trials": {
     "NCT00696657": {
