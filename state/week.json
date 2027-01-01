@@ -1,6 +1,6 @@
 {
   "started": "2026-12-28",
-  "updated": "2026-12-31T20:30:19+00:00",
+  "updated": "2027-01-01T20:49:28+00:00",
   "changes": [
     {
       "id": "news-9ce474994413",
@@ -48,6 +48,22 @@
       "extra": {
         "summary": "Health Ministry issues warning against weight loss drug retatrutide after 2 women hospitalized The Times of Israel",
         "published": "2026-12-29T10:20:13+00:00"
+      }
+    },
+    {
+      "id": "news-7d4bc4814778",
+      "kind": "news",
+      "drug": "retatrutide",
+      "what": "Health Warning: Retatrutide Use Linked to Severe Side Effects Ministry of Health",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9paUlHU19CbVdmU0xOY3J0RHVlRkc0VDc4WFo3emE3blo0a1c1YTdWbkpyMzVhR2FjSEQ2U2JBa2JFcVd0ZmhvMUVjQVVtc210?oc=5",
+      "source": "GOV.IL",
+      "why": "A weekly shot that acts on three hormones. In its final-stage trial it produced the largest weight loss of any drug so far.",
+      "topic": "",
+      "found": "2027-01-01T20:49:28+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Health Warning: Retatrutide Use Linked to Severe Side Effects Ministry of Health GOV.IL",
+        "published": "2026-12-29T08:00:00+00:00"
       }
     }
   ],
