@@ -1,6 +1,6 @@
 {
   "started": "2026-12-28",
-  "updated": "2027-01-01T20:49:28+00:00",
+  "updated": "2027-01-02T18:55:34+00:00",
   "changes": [
     {
       "id": "news-9ce474994413",
@@ -65,7 +65,41 @@
         "summary": "Health Warning: Retatrutide Use Linked to Severe Side Effects Ministry of Health GOV.IL",
         "published": "2026-12-29T08:00:00+00:00"
       }
+    },
+    {
+      "id": "news-fa20523d6057",
+      "kind": "news",
+      "drug": "tirzepatide",
+      "what": "Mounjaro and Wegovy \u2018too good to be true\u2019 warning as \u2018concern\u2019 raised",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2ZySFpYSFVNMUZYdDBHbGVyQ1RuOFlid3FkTE1Zekh1dS1BTy14RUE0V3o2QmhFRklxOEdEVWp5S3hEaTdLNXFXRURpVjA5TjFFSlI1V3RPdWNWNlE0NV9tbU9CZ05vbHNTczhfZXY5YW9uYVMtWE1Cb3JZaGRTd9IBhgFBVV95cUxOMWpFeW8zR1FINmZUQWpZVllDY05xR1lqcTZ3dlNDNHFVM0hhQVNjMU1lMWZhQW02YVpRSkE0OUJCWmhrQUtxSkVDZENtMS14WXBId0tjTGJyLVY4Qmg3UVZTWDJIMVJPR251SFJYQjJmclVoT3ZfbUgxQThDTDZiUF9EekM0QQ?oc=5",
+      "source": "The Mirror",
+      "why": "A weekly shot that acts on two gut hormones (GIP and GLP-1) to reduce appetite. Sold as Zepbound for weight and Mounjaro for diabetes.",
+      "topic": "",
+      "found": "2027-01-02T18:55:34+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Mounjaro and Wegovy \u2018too good to be true\u2019 warning as \u2018concern\u2019 raised The Mirror",
+        "published": "2027-01-02T08:37:00+00:00"
+      }
+    },
+    {
+      "id": "news-119254fead48",
+      "kind": "news",
+      "drug": "donanemab",
+      "what": "Korea approves Lilly\u2019s Alzheimer\u2019s drug Kisunla for early-stage patients",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQckJfSTVfallwcUVubHdsWldOZFBKT3U5WWRtODRmd200bk02WktIODBQc0Q3dndQdkJHOGdENjJuMWtDT1NBdGFzM0lXXy1BVWM4b3RZVkxhMDFoX2ZMOFZ4anhGUFRBcko4NzBlZks2eEs3QjBSd3pzaUdrMkY5WtIBlAFBVV95cUxQRklQNE1obmZ2U3ZyUVpsWnNNc1JlRlNGSEx2NzA2R1dwYW5vb05kX1R4VkJMN1N1Q3ptaWEwYnBHM0hTTHRNc2gwbzNPQ0x5SDB5RE1rWGdOSW81MnhwV2lPTThKZ1RuOExlY2x5aC1lQ2xwNnJVUDlXTDdXbzNBUm5Ea0JpaFd6VHJ4Qk1UUnRoR09M?oc=5",
+      "source": "Chosunbiz",
+      "why": "A monthly infusion that clears amyloid from the brain in early Alzheimer's. Treatment can stop once the amyloid is gone.",
+      "topic": "",
+      "found": "2027-01-02T18:55:34+00:00",
+      "tier": "top",
+      "extra": {
+        "summary": "Korea approves Lilly\u2019s Alzheimer\u2019s drug Kisunla for early-stage patients Chosunbiz",
+        "published": "2026-12-24T08:00:00+00:00"
+      }
     }
   ],
-  "errors": []
+  "errors": [
+    "Google News"
+  ]
 }
